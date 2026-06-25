@@ -1,3 +1,3 @@
-Establecer la conexión con la universidad austrla:
+# Obsoleto — ver documentación actual
 
-sudo ipsec up VPN-uach
+**Usar:** [referencia_vpn_uach.md](referencia_vpn_uach.md)

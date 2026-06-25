@@ -5,3 +5,5 @@ numpy
 Pillow
 tqdm
 ultralytics
+scikit-learn
+ipykernel

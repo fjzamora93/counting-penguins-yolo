@@ -7,7 +7,7 @@ from typing import Tuple
 from rasterio.windows import Window
 import numpy as np
 
-from utils.img_fun import ensure_rgb_channels
+from utils.image_processing import ensure_rgb_channels
 
 # Funciones para el procesamiento de imágenes
 def hello():

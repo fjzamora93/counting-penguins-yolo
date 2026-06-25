@@ -1,16 +1,3 @@
-Crear entorno virtual:
+# Obsoleto — ver documentación actual
 
-python -m venv venv
-
-
-Activar el torno virutal
-
-venv/Scripts/activate
-
-O en linux:
-
-source venv/bin/activate
-
-
-Activar las librerías
-pip freeze > global_requirements.txt
+**Usar:** [01_entorno_virtual.md](01_entorno_virtual.md)
